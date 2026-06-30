@@ -1,0 +1,76 @@
+{
+  "martil_hospitals": [
+    {
+      "name": "Hôpital de Jour de Martil",
+      "phone": "05399-79020",
+      "lat": 35.6171,
+      "lng": -5.2755,
+      "distance": "0.5 km"
+    },
+    {
+      "name": "Clinique du Croissant Rouge Tétouan",
+      "phone": "05399-63434",
+      "lat": 35.5722,
+      "lng": -5.3672,
+      "distance": "9.5 km"
+    },
+    {
+      "name": "Hôpital Provincial Saniat Rmel Tétouan",
+      "phone": "05399-61424",
+      "lat": 35.5623,
+      "lng": -5.3533,
+      "distance": "10.1 km"
+    },
+    {
+      "name": "Clinique Nakhla Tétouan",
+      "phone": "05399-65656",
+      "lat": 35.5815,
+      "lng": -5.3611,
+      "distance": "8.8 km"
+    },
+    {
+      "name": "Centre de Santé Urbain Martil",
+      "phone": "05399-79250",
+      "lat": 35.6215,
+      "lng": -5.2692,
+      "distance": "1.2 km"
+    }
+  ],
+  "casablanca_hospitals": [
+    {
+      "name": "CHU Ibn Rochd",
+      "phone": "05224-84040",
+      "lat": 33.5786,
+      "lng": -7.6225,
+      "distance": "1.2 km"
+    },
+    {
+      "name": "Hôpital International Cheikh Khalifa",
+      "phone": "05229-89898",
+      "lat": 33.5612,
+      "lng": -7.6631,
+      "distance": "4.5 km"
+    },
+    {
+      "name": "Clinique Jerrada Oasis",
+      "phone": "05222-51414",
+      "lat": 33.5654,
+      "lng": -7.6321,
+      "distance": "2.8 km"
+    },
+    {
+      "name": "Hôpital Moulay Youssef",
+      "phone": "05222-00527",
+      "lat": 33.6022,
+      "lng": -7.5678,
+      "distance": "5.1 km"
+    },
+    {
+      "name": "Hôpital Al Harouchi (Pédiatrie)",
+      "phone": "05224-84040",
+      "lat": 33.5791,
+      "lng": -7.6218,
+      "distance": "1.3 km"
+    }
+  ]
+}
